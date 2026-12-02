@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D³ Technologies · David Ibukun Samuel</title>
+<meta name="description" content="D³ Technologies is the studio of David Ibukun Samuel, a full-stack developer in Nigeria building reliable web products, from interface to database. Open to remote roles.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="D³ Technologies · David Ibukun Samuel">
+<meta property="og:description" content="Full-stack developer building reliable web products, from interface to database. Six products built, five live. Open to remote roles.">
+<meta name="theme-color" content="#F6F1E9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1a3f'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23F6F1E9'%3ED%C2%B3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+/* VOICE: calm, premium, editorial; a studio's annual report, not a resume
+   IDEA: a quiet technology studio: data settles into the D³ mark, then the work speaks
+   PICTURE: intro of data streams resolving into D³; hero "systems" panel listing six products with live pulses
+   COLOUR and TYPE: AVRAMS ivory #F6F1E9 ground, navy #0a1a3f, royal blue #1a3fae, ink #0E0D0C; Cormorant display + Jost body
+   LAYOUT: ivory body with a navy contact band; one column under 760px */
+:root{color-scheme:light;--iv:#F6F1E9;--iv2:#EFE7DA;--iv3:#E6DCCB;--line:#DED3C2;--ink:#0E0D0C;--text:#3d3a35;--muted:#6f685e;--navy:#0a1a3f;--navy2:#0f2659;--blue:#1a3fae;--sky:#9fb7f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--iv);color:var(--text);font:17px/1.65 Jost,system-ui,sans-serif;font-weight:400;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;color:var(--navy);margin:0;font-weight:600;letter-spacing:-.01em;line-height:1.05;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.i{flex:none;vertical-align:-3px}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:var(--iv);display:grid;place-items:center;transition:opacity .9s ease,visibility .9s}
+#intro.out{opacity:0;visibility:hidden}
+#intro canvas{position:absolute;inset:0;width:100%;height:100%}
+#intro .cap{position:absolute;left:0;right:0;bottom:16vh;text-align:center;opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
+#intro .cap.on{opacity:1;transform:none}
+#intro .cap b{display:block;font:600 clamp(26px,4.5vw,40px)/1.1 Cormorant,Georgia,serif;color:var(--navy);letter-spacing:.02em}
+#intro .cap span{display:block;margin-top:8px;font-size:14px;color:var(--muted);letter-spacing:.04em}
+#intro .bar{position:absolute;left:50%;bottom:9vh;width:min(220px,50vw);height:2px;background:var(--iv3);transform:translateX(-50%);border-radius:2px;overflow:hidden}
+#intro .bar i{display:block;height:100%;width:0;background:var(--blue)}
+.skip{position:absolute;top:max(18px,env(safe-area-inset-top));right:18px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:rgba(246,241,233,.85);color:var(--navy);font:500 14px/1 Jost,system-ui,sans-serif;cursor:pointer}
+
+/* sound */
+.snd{position:fixed;right:16px;bottom:16px;z-index:120;display:flex;align-items:center;gap:8px;height:46px;padding:0 16px 0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(246,241,233,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--navy);font:500 14px/1 Jost,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px -16px rgba(10,26,63,.45)}
+.snd .eq{display:flex;align-items:flex-end;gap:2px;height:14px;width:16px}
+.snd .eq i{flex:1;background:var(--blue);height:30%;border-radius:1px}
+.snd.on .eq i{animation:eq 1.1s ease-in-out infinite}
+.snd.on .eq i:nth-child(2){animation-delay:.2s}.snd.on .eq i:nth-child(3){animation-delay:.45s}
+@keyframes eq{0%,100%{height:25%}50%{height:100%}}
+@media(max-width:600px){.snd{width:46px;padding:0;justify-content:center}.snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,241,233,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy);white-space:nowrap}
+.mk{width:38px;height:38px;border-radius:10px;background:var(--navy);color:var(--iv);display:grid;place-items:center;font:600 19px/1 Cormorant,Georgia,serif;flex:none}
+.brand b{font:600 21px/1 Cormorant,Georgia,serif;letter-spacing:.01em}
+.links{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;color:var(--text);font-size:15px;padding:10px 13px;border-radius:999px}
+.links a:hover{background:var(--iv2);color:var(--navy)}
+.links a.hire{background:var(--navy);color:var(--iv)}
+@media(max-width:700px){.brand b{display:none}.links a{padding:10px 11px;font-size:14.5px}.links a.hw{display:none}}
+
+/* hero */
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,88px)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--navy);border:1px solid var(--line);background:var(--iv2);padding:6px 14px;border-radius:999px}
+.chip::before{content:'';width:7px;height:7px;border-radius:50%;background:#2f9e62;box-shadow:0 0 0 0 rgba(47,158,98,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,158,98,.45)}70%{box-shadow:0 0 0 9px rgba(47,158,98,0)}100%{box-shadow:0 0 0 0 rgba(47,158,98,0)}}
+.hero h1{font-size:clamp(46px,7vw,84px);line-height:.98;margin:22px 0 14px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--blue)}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--ink);max-width:36ch;font-weight:400}
+.sub{margin-top:14px;max-width:54ch;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:50px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15.5px;border:1px solid var(--navy);color:var(--navy);position:relative;overflow:hidden;isolation:isolate}
+.btn.p{background:var(--navy);color:var(--iv)}
+.btn.p::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.btn:hover{transform:translateY(-1px)}
+
+.sys{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 40px 80px -40px rgba(10,26,63,.35);position:relative;overflow:hidden}
+.sys::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(10,26,63,.035) 27px 28px);pointer-events:none}
+.sys header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;position:relative}
+.sys header b{font:600 22px/1 Cormorant,Georgia,serif;color:var(--navy)}
+.sys header span{font-size:13px;color:var(--muted)}
+.row{display:flex;align-items:center;gap:13px;padding:11px 12px;border-radius:14px;border:1px solid transparent;text-decoration:none;position:relative}
+.row:hover{border-color:var(--line);background:var(--iv)}
+.lg{width:42px;height:42px;border-radius:11px;overflow:hidden;flex:none;box-shadow:0 6px 16px -10px rgba(10,26,63,.5)}
+.lg svg{display:block;width:100%;height:100%}
+.rt{flex:1}.rt b{display:block;color:var(--ink);font-weight:500;font-size:15.5px;line-height:1.3}.rt span{font-size:13.5px;color:var(--muted)}
+.st{font-size:12.5px;font-weight:500;white-space:nowrap;display:flex;align-items:center;gap:6px;color:#1f7a4c}
+.st::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;animation:blink 2.6s ease-in-out infinite}
+.st.d{color:#9a6b12}.st.t{color:var(--blue)}
+@keyframes blink{50%{opacity:.25}}
+.ticker{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);position:relative;min-height:2.2em}
+
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--iv2)}
+.stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+
+.stats .w>div:first-child{border-left:0}
+.stats .w>div{padding:26px 18px;border-left:1px solid var(--line)}
+.stats b{display:block;font:600 clamp(34px,4vw,46px)/1 Cormorant,Georgia,serif;color:var(--navy)}
+.stats span{font-size:14px;color:var(--muted)}
+@media(max-width:760px){.stats .w{grid-template-columns:1fr 1fr}.stats .w>div:nth-child(3){border-left:0}.stats .w>div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* sections */
+.band{padding:clamp(64px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sh h2{font-size:clamp(38px,5vw,56px)}
+.sh p{max-width:46ch;color:var(--muted)}
+
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 30px 60px -40px rgba(10,26,63,.45)}
+.card .top{display:flex;align-items:center;gap:14px}
+.card .top .lg{width:52px;height:52px;border-radius:13px}
+.card h3{font-size:30px}
+.card .cat{font-size:14px;color:var(--muted)}
+.card .no{margin-left:auto;font:500 italic 22px/1 Cormorant,Georgia,serif;color:var(--sky)}
+.card ul{margin:0;padding-left:18px;color:var(--text);font-size:15.5px}
+.card li{margin:4px 0}
+.card .note{font-size:14px;background:var(--iv);border:1px solid var(--line);border-radius:12px;padding:10px 13px;color:var(--muted)}
+.tg{display:flex;flex-wrap:wrap;gap:6px}.tg span{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--iv);border:1px solid var(--line);color:var(--navy)}
+.lk{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.lk a{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14.5px;font-weight:500;color:var(--navy)}
+.lk a:first-child{background:var(--navy);border-color:var(--navy);color:var(--iv)}
+.badge{font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:999px;background:#fbeed2;color:#8a5d0c;align-self:flex-start}
+@media(max-width:860px){.work{grid-template-columns:1fr}}
+
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.tl li{position:relative;padding:0 0 28px 26px}
+.tl li::before{content:'';position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--iv);border:2px solid var(--blue)}
+.tl .when{font-size:13.5px;color:var(--muted)}
+.tl h3{font-size:25px;margin:2px 0 6px}
+.tl p,.tl ul{font-size:15.5px}
+.tl ul{margin:6px 0 0;padding-left:18px}
+.sk{display:grid;gap:16px}
+.sk div{border-top:1px solid var(--line);padding-top:14px}
+.sk b{display:block;font:600 21px/1.2 Cormorant,Georgia,serif;color:var(--navy);margin-bottom:6px}
+@media(max-width:860px){.xp{grid-template-columns:1fr}}
+
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.how div{border-top:2px solid var(--navy);padding-top:16px}
+.how h3{font-size:25px;margin-bottom:6px}
+.how p{font-size:15.5px;color:var(--muted)}
+.proof{margin-top:34px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.proof .big{font:600 clamp(40px,6vw,64px)/1 Cormorant,Georgia,serif;color:var(--navy)}
+.proof small{display:block;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin-top:14px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--iv3)}
+.dots i.ok{background:var(--blue)}
+@media(max-width:860px){.how{grid-template-columns:1fr 1fr}.proof{grid-template-columns:1fr}}
+@media(max-width:520px){.how{grid-template-columns:1fr}}
+
+.contact{background:linear-gradient(170deg,var(--navy),var(--navy2));color:#dfe6f6;position:relative;overflow:hidden}
+.contact::before{content:'';position:absolute;inset:-40%;background:radial-gradient(closest-side,rgba(255,255,255,.13),transparent 70%) no-repeat;background-size:50% 50%;animation:orb 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes orb{0%{background-position:15% 20%}100%{background-position:75% 65%}}
+.contact .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.contact h2{color:var(--iv);font-size:clamp(42px,6vw,68px)}
+.contact h2 em{color:var(--sky);font-weight:500}
+.contact p{margin-top:16px;max-width:44ch}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);text-decoration:none;color:#fff}
+.cl a:hover{background:rgba(255,255,255,.1)}
+.cl .ic{width:40px;height:40px;border-radius:11px;background:var(--iv);color:var(--navy);display:grid;place-items:center;flex:none}
+.cl small{display:block;font-size:12.5px;color:#aebbe0}.cl b{font-weight:500;font-size:15.5px;overflow-wrap:anywhere}
+@media(max-width:860px){.contact .w{grid-template-columns:1fr}}
+footer{background:var(--navy);color:#9fadd3;font-size:13.5px;border-top:1px solid rgba(255,255,255,.1)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;padding-bottom:84px}
+
+[data-r]{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+[data-r].in{opacity:1;transform:none}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}[data-r]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <canvas id="fx"></canvas>
+  <div class="cap"><b>D³ Technologies</b><span>David Ibukun Samuel · Dave De Developer</span></div>
+  <div class="bar"><i></i></div>
+  <button class="skip" type="button" aria-label="Skip intro">Skip</button>
+</div>
+
+<button class="snd" type="button" aria-pressed="false" aria-label="Turn ambient sound on"><span class="eq"><i></i><i></i><i></i></span><span class="lb">Sound off</span></button>
+
+<nav class="nav" aria-label="Sections"><div class="w">
+  <a class="brand" href="#top"><span class="mk">D³</span><b>D³ Technologies</b></a>
+  <div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a class="hw" href="#how">How I work</a><a class="hire" href="#contact">Hire me</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div data-r>
+    <span class="chip">Open to remote roles · WAT (UTC+1)</span>
+    <h1>David Ibukun Samuel, <em>full&#8209;stack developer.</em></h1>
+    <p class="lead">I build web products people can rely on, from the interface to the database behind it.</p>
+    <p class="sub">D³ Technologies is my studio. I've taken six products from idea to working software, five of them live, with payments, authentication, AI features and automated content behind them. I started on a customer support and QA desk, so I build for real users and the moments things go wrong.</p>
+    <div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="https://david-ibukun-portfolio-cv.vercel.app/cv.pdf" target="_blank" rel="noopener">View my CV</a><a class="btn" href="#contact">Contact</a></div>
+  </div>
+  <aside class="sys" data-r aria-label="Products I've built">
+    <header><b>Systems online</b><span>6 products</span></header>
+    <a class="row" href="https://evergreen-ventures-xi.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="evg6x1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#16A34A"/><stop offset="1" stop-color="#047857"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="#04241B"/><path d="M24 9c8.5 4.6 12.4 11.2 11.2 18.5C34 34.6 29 38.6 24 39c-5-.4-10-4.4-11.2-11.5C11.6 20.2 15.5 13.6 24 9Z" fill="url(#evg6x1)"/><path d="M24 15v24M24 23l-5-4M24 30l6-5" stroke="#F3E8FF" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="35.5" cy="12.5" r="3.5" fill="#7E22CE"/></svg></span><span class="rt"><b>Evergreen Ventures</b><span>Online shop</span></span><span class="st ">Live</span></a><a class="row" href="https://student-savings-seven.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563eb"/><text x="16" y="23" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" fill="#fff">S</text></svg></span><span class="rt"><b>Student Savings</b><span>Savings app</span></span><span class="st t">Test mode</span></a><a class="row" href="https://avrams.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E0D0C"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#B49A64">A</text></svg></span><span class="rt"><b>AVRAMS</b><span>Fashion storefront</span></span><span class="st ">Live</span></a><a class="row" href="https://easy-travel-mauve.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C65D32"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M19.5 12.5l-2 5-5 2 2-5z" fill="#fff"/></svg></span><span class="rt"><b>Easy Travel</b><span>Travel research</span></span><span class="st ">Live</span></a><a class="row" href="https://kingdom-chronicle.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#15140f"/><path d="M28 10h8v14h14v8H36v22h-8V32H14v-8h14z" fill="#c8292d"/></svg></span><span class="rt"><b>Kingdom Chronicle</b><span>Christian news</span></span><span class="st ">Live</span></a><a class="row" href="https://hairvision-eight.vercel.app" target="_blank" rel="noopener"><span class="lg"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="hvgx6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d9b1"/><stop offset=".55" stop-color="#d4a373"/><stop offset="1" stop-color="#a0522d"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="#0d0b0a"/><path d="M150 330c0-95 48-170 106-170s106 75 106 170" fill="none" stroke="url(#hvgx6)" stroke-width="22" stroke-linecap="round"/><path d="M188 330c0-70 30-124 68-124s68 54 68 124" fill="none" stroke="url(#hvgx6)" stroke-width="14" stroke-linecap="round" opacity=".7"/><text x="256" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="78" font-weight="700" fill="url(#hvgx6)">D³</text></svg></span><span class="rt"><b>HairVision AI</b><span>AI hairstyle studio</span></span><span class="st d">Working demo</span></a>
+    <div class="ticker" aria-hidden="true"><div id="tk">news robot · 40+ sources checked · 0 duplicates</div></div>
+  </aside>
+</div></header>
+
+<section class="stats" aria-label="At a glance"><div class="w">
+  <div><b>6</b><span>products built</span></div>
+  <div><b>5</b><span>live on the web</span></div>
+  <div><b>28</b><span>automated tests on one product, all passing</span></div>
+  <div><b>4.35</b><span>CGPA, B.Sc. Software Engineering</span></div>
+</div></section>
+
+<section class="band" id="work"><div class="w">
+  <div class="sh" data-r><h2>Selected work</h2><p>Each one is a real product with real users in mind: what it does, what I built, and the tools behind it.</p></div>
+  <div class="work"><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="evg6x7" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#16A34A"/><stop offset="1" stop-color="#047857"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="#04241B"/><path d="M24 9c8.5 4.6 12.4 11.2 11.2 18.5C34 34.6 29 38.6 24 39c-5-.4-10-4.4-11.2-11.5C11.6 20.2 15.5 13.6 24 9Z" fill="url(#evg6x7)"/><path d="M24 15v24M24 23l-5-4M24 30l6-5" stroke="#F3E8FF" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="35.5" cy="12.5" r="3.5" fill="#7E22CE"/></svg></span><div><h3>Evergreen Ventures</h3><span class="cat">E-commerce · Nigeria</span></div><span class="no">01</span></div><p>An installable online shop built around how Nigerians already buy: bank transfer, then a WhatsApp message.</p><ul><li>Checkout saves the transfer reference and receipt, then opens WhatsApp with the order pre-filled</li><li>Order references and a tracking page; live stock that marks itself sold out</li><li>Database-enforced prices and stock: 20 buyers for 3 items, none oversold</li></ul><div class="tg"><span>React</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>PWA</span><span>Playwright</span></div><div class="lk"><a href="https://evergreen-ventures-xi.vercel.app" target="_blank" rel="noopener">Live shop ↗</a></div></article><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563eb"/><text x="16" y="23" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" fill="#fff">S</text></svg></span><div><h3>Student Savings</h3><span class="cat">Fintech · Students</span></div><span class="no">02</span></div><p>A savings app where students deposit with Paystack, keep a Stash and save towards targets.</p><ul><li>Deposits are confirmed with Paystack on the server before any balance changes</li><li>A PIN on every money move, with a 15-minute lock after 5 wrong tries</li><li>A separate, read-only admin site for money held and failed payments</li></ul><div class="tg"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Paystack</span><span>Serverless</span></div><div class="lk"><a href="https://student-savings-seven.vercel.app" target="_blank" rel="noopener">Open app ↗</a><a href="https://student-savings-admin.vercel.app" target="_blank" rel="noopener">Admin ↗</a></div></article><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E0D0C"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#B49A64">A</text></svg></span><div><h3>AVRAMS</h3><span class="cat">Fashion · Lagos</span></div><span class="no">03</span></div><p>An editorial storefront for a premium ready-to-wear house: women&#x27;s, men&#x27;s and unisex collections.</p><ul><li>Shareable filters for women, men, unisex, new arrivals and collections</li><li>Every product classified, so nothing lands in the wrong section</li><li>Catalogue launched first, with checkout clearly marked as opening soon</li></ul><div class="tg"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span></div><div class="lk"><a href="https://avrams.vercel.app" target="_blank" rel="noopener">Storefront ↗</a></div></article><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C65D32"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M19.5 12.5l-2 5-5 2 2-5z" fill="#fff"/></svg></span><div><h3>Easy Travel</h3><span class="cat">Travel · Research</span></div><span class="no">04</span></div><p>Destination research for travellers, built only on free, official data.</p><ul><li>Country profiles, state-level security maps and visa checks</li><li>Trip budgets and live news in one place</li></ul><div class="tg"><span>React</span><span>TypeScript</span><span>Leaflet</span><span>Vitest</span></div><div class="lk"><a href="https://easy-travel-mauve.vercel.app" target="_blank" rel="noopener">Live site ↗</a></div></article><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#15140f"/><path d="M28 10h8v14h14v8H36v22h-8V32H14v-8h14z" fill="#c8292d"/></svg></span><div><h3>Kingdom Chronicle</h3><span class="cat">Media · Global</span></div><span class="no">05</span></div><p>A free, global Christian news site that finds, sorts and publishes stories on its own, in five languages.</p><ul><li>A news robot reads 40+ sources every two hours and merges duplicates</li><li>A Bible reader with 7 free translations in 5 languages</li><li>28 automated tests guard every update; if one fails, nothing publishes</li></ul><div class="tg"><span>Node.js</span><span>GitHub Actions</span><span>RSS</span><span>GDELT</span></div><div class="lk"><a href="https://kingdom-chronicle.vercel.app" target="_blank" rel="noopener">Live site ↗</a></div></article><article class="card" data-r><div class="top"><span class="lg"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="hvgx12" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d9b1"/><stop offset=".55" stop-color="#d4a373"/><stop offset="1" stop-color="#a0522d"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="#0d0b0a"/><path d="M150 330c0-95 48-170 106-170s106 75 106 170" fill="none" stroke="url(#hvgx12)" stroke-width="22" stroke-linecap="round"/><path d="M188 330c0-70 30-124 68-124s68 54 68 124" fill="none" stroke="url(#hvgx12)" stroke-width="14" stroke-linecap="round" opacity=".7"/><text x="256" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="78" font-weight="700" fill="url(#hvgx12)">D³</text></svg></span><div><h3>HairVision AI</h3><span class="cat">AI · Beauty</span></div><span class="no">06</span></div><span class="badge">Working demo</span><p>An AI hairstyle studio: scan your face, explore 131 hairstyles with a focus on Nigerian and African styles, and try new styles and colours on your own photo.</p><ul><li>On-device face scan with Google MediaPipe; the photo isn&#x27;t uploaded for scanning</li><li>A 0–100 match score for each style, explained for your face shape</li><li>AI try-on that keeps your face unchanged, behind login, consent and usage limits</li></ul><p class="note">Fully built. The AI try-on runs on Google&#x27;s Gemini image API, which needs a paid monthly plan, so it isn&#x27;t public yet.</p><div class="tg"><span>React</span><span>TypeScript</span><span>MediaPipe</span><span>Gemini API</span><span>Supabase</span></div><div class="lk"><a href="https://hairvision-eight.vercel.app" target="_blank" rel="noopener">View demo ↗</a></div></article></div>
+</div></section>
+
+<section class="band" id="experience" style="background:var(--iv2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="w">
+  <div class="sh" data-r><h2>Experience &amp; skills</h2><p>Where I've worked and studied, and the tools I use to ship.</p></div>
+  <div class="xp">
+    <ol class="tl" data-r>
+      <li><span class="when">Now</span><h3>D³ Technologies</h3><p>Building and shipping web products, and open to remote developer, product and QA roles. Awaiting NYSC mobilisation.</p></li>
+      <li><span class="when">2026</span><h3>Six products built</h3><p>Evergreen Ventures, Student Savings, AVRAMS, Easy Travel, Kingdom Chronicle and HairVision AI.</p></li>
+      <li><span class="when">Apr – Oct 2025</span><h3>Customer Support &amp; QA Intern (SIWES)</h3><p>Stipend Integrated Solutions, Ikenne</p><ul><li>Supported users of the Stipend mobile app during development, resolving account issues</li><li>Turned user complaints into clear, reproducible issue reports for the developers</li><li>Manually tested new features and releases: user flows, screens and edge cases</li><li>Built WordPress websites, managed their hosting and optimised images for the web</li></ul></li>
+      <li><span class="when">2022 – 2026</span><h3>B.Sc. (Hons) Software Engineering</h3><p>Precious Cornerstone University, Ibadan · Second Class Honours (Upper Division), CGPA 4.35 / 5.00</p></li>
+    </ol>
+    <div class="sk" data-r>
+      <div><b>Frontend</b>React, TypeScript, JavaScript, Vite, Tailwind CSS, Framer Motion, HTML, CSS</div>
+      <div><b>Backend &amp; data</b>Supabase, PostgreSQL, Row Level Security, Edge Functions, REST APIs, Authentication, Storage</div>
+      <div><b>AI &amp; vision</b>Google Gemini image API, Google MediaPipe Face Landmarker</div>
+      <div><b>Payments &amp; apps</b>Paystack, Vercel serverless functions, Progressive Web Apps, offline support</div>
+      <div><b>Automation</b>Node.js, GitHub Actions CI, RSS and Atom feeds, GDELT</div>
+      <div><b>Testing &amp; QA</b>Manual testing, Playwright, Vitest, bug reporting, user acceptance checks</div>
+      <div><b>Web &amp; tools</b>WordPress, web hosting, image editing, Git, Figma, VS Code, Vercel</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="w">
+  <div class="sh" data-r><h2>How I work</h2><p>The habits I bring to a remote team.</p></div>
+  <div class="how">
+    <div data-r><h3>Problem first</h3><p>Who it's for, what hurts, and what we won't build yet.</p></div>
+    <div data-r><h3>Decisions in writing</h3><p>Options, trade-offs and the number that proves it worked.</p></div>
+    <div data-r><h3>Test like a customer</h3><p>Money paths, permissions, two people at once, slow phones, offline.</p></div>
+    <div data-r><h3>Ship, then improve</h3><p>Launch what works, label what's coming, and learn from use.</p></div>
+  </div>
+  <div class="proof" data-r>
+    <div><small>Overselling test · Evergreen Ventures</small><div class="big">20 → 3</div><p style="margin-top:8px">Twenty buyers tried to take the last three items at the same moment. Checkout locks stock while an order is placed, so exactly three succeeded and none were oversold.</p></div>
+    <div><div class="dots" aria-label="20 buyers, 3 succeeded"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="w">
+  <div data-r><h2>Let's build <em>something reliable.</em></h2><p>I'm looking for a remote developer, product or QA role, full-time or as an intern, on a team that cares about getting things right for users.</p></div>
+  <div class="cl" data-r>
+    <a href="mailto:Ibukundavid552@gmail.com"><span class="ic"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span><small>Email</small><b>Ibukundavid552@gmail.com</b></span></a>
+    <a href="tel:+2349127106664"><span class="ic"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><small>Phone</small><b>+234 912 710 6664 · +234 813 416 5518</b></span></a>
+    
+    <a href="https://david-ibukun-portfolio-cv.vercel.app/cv.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></span><span><small>CV</small><b>View my two-page CV</b></span></a>
+    <div><span class="ic"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Location</small><b>Nigeria · remote, WAT (UTC+1)</b></span></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>© 2026 D³ Technologies · David Ibukun Samuel</span><span>D³ — Dave De Developer</span></div></footer>
+
+<script>{
+/* reveal on scroll */
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('[data-r]').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+/* status ticker */
+const tk=document.getElementById('tk'),lines=['news robot · 40+ sources checked · 0 duplicates','checkout · stock locked · 0 oversold','deposit · confirmed with Paystack on the server','face scan · 478 landmarks · on device','tests · 28 of 28 passing','travel · security map updated'];let ti=0;
+setInterval(()=>{ti=(ti+1)%lines.length;tk.textContent=lines[ti]},2600);
+
+/* intro: data settles into the D³ mark (about 5 s, skippable, first visit only) */
+const intro=document.getElementById('intro'),cv=document.getElementById('fx'),cx=cv.getContext('2d'),bar=intro.querySelector('.bar i'),cap=intro.querySelector('.cap');
+let seen=false;try{seen=sessionStorage.getItem('d3-intro')==='1'}catch(e){}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let raf=0,done=false;
+const end=()=>{if(done)return;done=true;cancelAnimationFrame(raf);intro.classList.add('out');try{sessionStorage.setItem('d3-intro','1')}catch(e){}setTimeout(()=>intro.remove(),1000)};
+intro.querySelector('.skip').addEventListener('click',end);
+if(seen||reduce){intro.remove();done=true}else{
+  const DPR=Math.min(2,devicePixelRatio||1);let W,H,pts=[];
+  const glyphs='01{}<>/=;#$'.split('');
+  const build=()=>{W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);
+    const o=document.createElement('canvas'),S=Math.min(W*.62,H*.42,420);o.width=Math.ceil(S*1.6);o.height=Math.ceil(S);
+    const g=o.getContext('2d');g.fillStyle='#000';g.font='600 '+Math.round(S*.92)+'px Cormorant, Georgia, serif';g.textAlign='center';g.textBaseline='middle';g.fillText('D³',o.width/2,o.height*.54);
+    const d=g.getImageData(0,0,o.width,o.height).data,step=Math.max(5,Math.round(S/62)),targets=[];
+    for(let y=0;y<o.height;y+=step)for(let x=0;x<o.width;x+=step)if(d[(y*o.width+x)*4+3]>140)targets.push([W/2-o.width/2+x,H*.44-o.height/2+y]);
+    pts=targets.map((t,i)=>{const a=Math.random()*Math.PI*2,r=Math.max(W,H)*(.6+Math.random()*.5);return{x:W/2+Math.cos(a)*r,y:H*.44+Math.sin(a)*r,tx:t[0],ty:t[1],dl:Math.random()*.9,s:step*.62,g:glyphs[i%glyphs.length]}})};
+  build();addEventListener('resize',()=>{if(!done)build()});
+  const streams=Array.from({length:26},(_,i)=>({x:Math.random(),sp:.08+Math.random()*.22,o:Math.random()}));
+  const T=5200,t0=performance.now();
+  const ease=t=>1-Math.pow(1-t,3);
+  const frame=now=>{const t=(now-t0)/T;cx.clearRect(0,0,W,H);
+    /* falling data streams */
+    cx.font='12px ui-monospace, Menlo, monospace';
+    for(const s of streams){const y=((now/1000*s.sp+s.o)%1)*H*1.3-H*.15,fade=Math.max(0,1-t*1.1);cx.fillStyle='rgba(26,63,174,'+(.12*fade)+')';for(let k=0;k<6;k++)cx.fillText(glyphs[(k+Math.floor(now/180))%glyphs.length],s.x*W,y-k*16)}
+    /* particles converge */
+    for(const p of pts){const k=Math.min(1,Math.max(0,(t*1.35-p.dl*.45)/.75)),e=ease(k),x=p.x+(p.tx-p.x)*e,y=p.y+(p.ty-p.y)*e;
+      cx.fillStyle=k<1?'rgba(26,63,174,'+(.35+.5*e)+')':'#0a1a3f';
+      if(k<.85){cx.font=Math.round(p.s*1.6)+'px ui-monospace, Menlo, monospace';cx.fillText(p.g,x,y)}else cx.fillRect(x-p.s/2,y-p.s/2,p.s,p.s)}
+    /* white light sweep across the mark */
+    if(t>.62){const sx=(t-.62)/.3*W*1.4-W*.2,gr=cx.createLinearGradient(sx-120,0,sx+120,0);gr.addColorStop(0,'rgba(246,241,233,0)');gr.addColorStop(.5,'rgba(255,255,255,.75)');gr.addColorStop(1,'rgba(246,241,233,0)');cx.fillStyle=gr;cx.globalCompositeOperation='source-atop';cx.fillRect(0,0,W,H);cx.globalCompositeOperation='source-over'}
+    if(t>.6)cap.classList.add('on');
+    bar.style.width=Math.min(100,t*100)+'%';
+    if(t<1)raf=requestAnimationFrame(frame);else setTimeout(end,350)};
+  raf=requestAnimationFrame(frame);
+}
+
+/* ambient sound: waterfall + birdsong, made in the browser; off until tapped */
+const btn=document.querySelector('.snd'),lb=btn.querySelector('.lb');let ac=null,master=null,on=false,birdT=0;
+const startAudio=()=>{
+  ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
+  /* water: brown-ish noise through filters, with a slow swell */
+  const len=ac.sampleRate*4,buf=ac.createBuffer(2,len,ac.sampleRate);
+  for(let c=0;c<2;c++){const d=buf.getChannelData(c);let last=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;last=(last+.045*w)/1.045;d[i]=last*3.2+w*.08}}
+  const src=ac.createBufferSource();src.buffer=buf;src.loop=true;
+  const hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=180;
+  const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1500;lp.Q.value=.4;
+  const wg=ac.createGain();wg.gain.value=.55;
+  const lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=.07;lg.gain.value=380;lfo.connect(lg);lg.connect(lp.frequency);lfo.start();
+  src.connect(hp);hp.connect(lp);lp.connect(wg);wg.connect(master);src.start();
+};
+const chirp=()=>{if(!on||!ac)return;const now=ac.currentTime,n=2+Math.floor(Math.random()*4),base=2600+Math.random()*1600,pan=ac.createStereoPanner?ac.createStereoPanner():null;
+  if(pan){pan.pan.value=Math.random()*1.6-.8;pan.connect(master)}
+  for(let k=0;k<n;k++){const o=ac.createOscillator(),g=ac.createGain(),t=now+k*(.12+Math.random()*.08),d=.07+Math.random()*.07;
+    o.type='sine';o.frequency.setValueAtTime(base,t);o.frequency.exponentialRampToValueAtTime(base*(1.25+Math.random()*.4),t+d*.45);o.frequency.exponentialRampToValueAtTime(base*.9,t+d);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05+Math.random()*.04,t+.012);g.gain.exponentialRampToValueAtTime(.0005,t+d);
+    o.connect(g);g.connect(pan||master);o.start(t);o.stop(t+d+.02)}
+  birdT=setTimeout(chirp,1800+Math.random()*4200)};
+btn.addEventListener('click',async()=>{
+  try{if(!ac)startAudio();on=!on;
+    if(on){await ac.resume();master.gain.cancelScheduledValues(ac.currentTime);master.gain.setTargetAtTime(.5,ac.currentTime,.6);clearTimeout(birdT);birdT=setTimeout(chirp,900)}
+    else{master.gain.setTargetAtTime(0,ac.currentTime,.3);clearTimeout(birdT)}
+  }catch(e){on=false}
+  btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',on);lb.textContent=on?'Sound on':'Sound off';btn.setAttribute('aria-label',on?'Turn ambient sound off':'Turn ambient sound on')});
+document.addEventListener('visibilitychange',()=>{if(ac&&on){document.hidden?ac.suspend():ac.resume()}});
+}</script>
+</body>
+</html>
