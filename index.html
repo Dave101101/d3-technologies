@@ -21,11 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap">
 <style>
-/* VOICE: calm, premium, editorial; a studio's annual report, not a resume
-   IDEA: a quiet technology studio: data settles into the D³ mark, then the work speaks
-   PICTURE: intro of data streams resolving into D³; hero "systems" panel listing six products with live pulses
-   COLOUR and TYPE: black and gold, from the Motionova palette nudged a touch deeper; black #0b0a08, gold #d6b068, champagne #ead6a6, ivory #f6efe1; Cormorant display + Jost body
-   LAYOUT: black sections alternate with warm black-and-gold bands (stats, experience, contact); one column under 760px */
+
 :root{color-scheme:dark;--iv:#0b0a08;--iv2:#15130f;--iv3:#2a251b;--line:#2b261d;--ink:#f3ecdf;--text:#cfc6b6;--muted:#a3998a;--navy:#f6efe1;--navy2:#e8dcc4;--blue:#d6b068;--sky:#ead6a6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
@@ -36,7 +32,6 @@ p{margin:0}a{color:inherit}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
 .i{flex:none;vertical-align:-3px}
 
-/* intro */
 #intro{position:fixed;inset:0;z-index:100;background:var(--iv);display:grid;place-items:center;transition:opacity .9s ease,visibility .9s}
 #intro.out{opacity:0;visibility:hidden}
 #intro canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -48,7 +43,6 @@ p{margin:0}a{color:inherit}
 #intro .bar i{display:block;height:100%;width:0;background:var(--blue)}
 .skip{position:absolute;top:max(18px,env(safe-area-inset-top));right:18px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:var(--navy);font:500 14px/1 Jost,system-ui,sans-serif;cursor:pointer}
 
-/* sound */
 .snd{position:fixed;right:16px;bottom:16px;z-index:120;display:flex;align-items:center;gap:8px;height:46px;padding:0 16px 0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--navy);font:500 14px/1 Jost,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px -16px rgba(0,0,0,.45)}
 .snd .eq{display:flex;align-items:flex-end;gap:2px;height:14px;width:16px}
 .snd .eq i{flex:1;background:var(--blue);height:30%;border-radius:1px}
@@ -57,7 +51,6 @@ p{margin:0}a{color:inherit}
 @keyframes eq{0%,100%{height:25%}50%{height:100%}}
 @media(max-width:600px){.snd{width:46px;padding:0;justify-content:center}.snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 
-/* nav */
 .nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav .w{display:flex;align-items:center;gap:16px;height:68px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy);white-space:nowrap}
@@ -67,10 +60,8 @@ p{margin:0}a{color:inherit}
 .links::-webkit-scrollbar{display:none}
 .links a{flex:none;text-decoration:none;color:var(--text);font-size:15px;padding:10px 13px;border-radius:999px}
 
-
 @media(max-width:700px){.brand b{display:none}}
 
-/* hero */
 .hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,88px)}
 .chip{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--navy);border:1px solid var(--line);background:var(--iv2);padding:6px 14px;border-radius:999px}
 .chip::before{content:'';width:7px;height:7px;border-radius:50%;background:#2f9e62;box-shadow:0 0 0 0 rgba(47,158,98,.5);animation:pulse 2.4s infinite}
@@ -84,7 +75,6 @@ p{margin:0}a{color:inherit}
 .btn.p{background:var(--navy);color:var(--iv)}
 .btn.p::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:shine 5s ease-in-out infinite}
 @keyframes shine{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
-
 
 .sys{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 40px 80px -40px rgba(0,0,0,.35);position:relative;overflow:hidden}
 .sys::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(0,0,0,.035) 27px 28px);pointer-events:none}
@@ -102,8 +92,6 @@ p{margin:0}a{color:inherit}
 @keyframes blink{50%{opacity:.25}}
 .ticker{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);position:relative;min-height:2.2em}
 
-
-/* stats */
 .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--iv2)}
 .stats .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 
@@ -113,7 +101,6 @@ p{margin:0}a{color:inherit}
 .stats span{font-size:14px;color:var(--muted)}
 @media(max-width:760px){.stats .w{grid-template-columns:1fr 1fr}.stats .w>div:nth-child(3){border-left:0}.stats .w>div:nth-child(n+3){border-top:1px solid var(--line)}}
 
-/* sections */
 .band{padding:clamp(64px,9vw,120px) 0}
 .sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px;flex-wrap:wrap}
 .sh h2{font-size:clamp(38px,5vw,56px)}
@@ -179,22 +166,16 @@ p{margin:0}a{color:inherit}
 footer{background:var(--navy);color:#9fadd3;font-size:13.5px;border-top:1px solid rgba(255,255,255,.1)}
 footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;padding-bottom:84px}
 
-
 @media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:36px}}
 
-
-/* INTERACTIONS: one timing system. Micro-interactions 160–340 ms, reveals 700–800 ms, on transform and opacity.
-   Hover effects only on devices with a real hover; every control also gets press feedback for touch. */
 :root{--e:cubic-bezier(.22,1,.36,1);--t1:160ms;--t2:240ms;--t3:340ms;--hb:#e6c47e;--glow:0 14px 30px -14px rgba(214,176,104,.55)}
 html{-webkit-tap-highlight-color:transparent}
 
-/* reveal: entrance uses `translate`, so hover can use `transform` without the two fighting */
 [data-r]{opacity:0;translate:0 18px;transition:opacity .7s var(--e) var(--d,0s),translate .7s var(--e) var(--d,0s)}
 [data-r].in{opacity:1;translate:0 0}
 [data-h]{opacity:0;transform:translateY(18px);transition:opacity .8s var(--e) var(--d,0s),transform .8s var(--e) var(--d,0s)}
 .ready [data-h]{opacity:1;transform:none}
 
-/* nav: sliding indicator + active section */
 .links{position:relative}
 .links a{position:relative;transition:color var(--t2) var(--e)}
 .links a:hover,.links a.on{color:var(--navy)}
@@ -223,7 +204,6 @@ html{-webkit-tap-highlight-color:transparent}
   .mm a:active::after{transform:translateX(4px)}
 }
 
-/* buttons */
 .btn,.lk a{transition:transform var(--t2) var(--e),background-color var(--t2) var(--e),color var(--t2) var(--e),border-color var(--t2) var(--e),box-shadow var(--t3) var(--e);touch-action:manipulation;-webkit-user-select:none;user-select:none;cursor:pointer}
 .btn .ar,.lk a .ar{flex:none;transition:transform var(--t2) var(--e)}
 .btn.p::after{animation:none;transition:transform .8s var(--e)}
@@ -240,7 +220,6 @@ html{-webkit-tap-highlight-color:transparent}
   .btn:active,.lk a:active{transform:translateY(0) scale(.97)}
 }
 
-/* hero */
 .hero{position:relative;isolation:isolate}
 .hero>.w{position:relative;z-index:1}
 .hbg{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
@@ -253,14 +232,11 @@ html{-webkit-tap-highlight-color:transparent}
 .row:active{transform:scale(.985)}
 @media(hover:hover){.sys:hover{animation-play-state:paused}.row:hover{transform:translateX(3px)}.row:hover .lg{transform:scale(1.07)}}
 
-/* pointer spotlight (fine pointers only, added by script) */
 .spot::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(214,176,104,.07),transparent 65%);opacity:0;transition:opacity var(--t3) var(--e)}
 .spot:hover::after{opacity:1}
 
-/* stats */
 .stats b{font-variant-numeric:tabular-nums}
 
-/* project cards */
 .card{position:relative;transition:opacity .7s var(--e) var(--d,0s),translate .7s var(--e) var(--d,0s),transform var(--t3) var(--e),box-shadow var(--t3) var(--e),border-color var(--t2) var(--e)}
 .card .lg{transition:transform var(--t3) var(--e)}
 .card .no{transition:color var(--t2) var(--e),transform var(--t3) var(--e)}
@@ -271,7 +247,6 @@ html{-webkit-tap-highlight-color:transparent}
   .card:hover .lk a:first-child .ar{transform:translate(2px,-2px)}
 }
 
-/* how I work + skills + timeline */
 .how>div{transition:opacity .7s var(--e) var(--d,0s),translate .7s var(--e) var(--d,0s),transform var(--t3) var(--e),border-color var(--t2) var(--e)}
 .how h3,.sk b{transition:color var(--t2) var(--e),transform var(--t2) var(--e)}
 .sk>div{position:relative}
@@ -288,7 +263,6 @@ html{-webkit-tap-highlight-color:transparent}
 .dots i{opacity:0;transform:scale(.4);transition:opacity .4s var(--e),transform .5s var(--e);transition-delay:calc(var(--i,0) * 35ms + 300ms)}
 .proof.in .dots i{opacity:1;transform:none}
 
-/* contact links */
 .cl a,.cl>div{transition:background-color var(--t2) var(--e),border-color var(--t2) var(--e),transform var(--t2) var(--e)}
 .cl .ic{transition:transform var(--t3) var(--e)}
 .cl a::after{content:'→';margin-left:auto;padding-left:8px;color:var(--sky);opacity:.45;transition:opacity var(--t2) var(--e),transform var(--t2) var(--e)}
@@ -296,7 +270,6 @@ html{-webkit-tap-highlight-color:transparent}
 .cl a:active{transform:scale(.985)}
 @media(hover:hover){.cl a:hover{border-color:rgba(234,214,166,.45);transform:translateX(3px)}.cl a:hover .ic{transform:scale(1.06)}.cl a:hover::after{opacity:1;transform:translateX(3px)}.cl a[target]:hover::after{transform:translate(2px,-2px)}}
 
-/* contact form */
 .cf{margin-top:30px;display:grid;gap:14px;max-width:520px}
 .cf .fr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 @media(max-width:520px){.cf .fr{grid-template-columns:1fr}}
@@ -328,7 +301,6 @@ html{-webkit-tap-highlight-color:transparent}
 .fs{font-size:14.5px;color:#cfdcff}
 .fs:empty{display:none}
 
-/* footer */
 footer em{font-style:normal}
 footer .fl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
 footer .fl a{display:inline-flex;align-items:center;gap:7px;min-height:36px;color:#dfe6f6;text-decoration:none;background:linear-gradient(var(--sky),var(--sky)) 0 calc(100% - 6px)/0 1px no-repeat;transition:background-size var(--t3) var(--e),color var(--t2) var(--e)}
@@ -336,7 +308,6 @@ footer .fl svg{transition:transform var(--t2) var(--e)}
 footer .fl a:active{opacity:.7}
 @media(hover:hover){footer .fl a:hover{color:#fff;background-size:100% 1px}footer .fl a:hover svg{transform:translateY(-2px)}}
 
-/* sound button */
 .snd{transition:transform var(--t2) var(--e),box-shadow var(--t3) var(--e),border-color var(--t2) var(--e);touch-action:manipulation}
 .snd:active{transform:scale(.95)}
 @media(hover:hover){.snd:hover{transform:translateY(-2px);border-color:var(--sky);box-shadow:0 14px 30px -14px rgba(214,176,104,.5)}}
@@ -350,9 +321,6 @@ footer .fl a:active{opacity:.7}
   .glow{display:none}
 }
 
-/* THEME: black and gold (Motionova palette, nudged deeper). Every surface has three layers:
-   black = near-black base + faint gold grid + warm glows;  band = warm black gradient + gold glows + fine dot field.
-   A live network (gold dots and lines) sits behind the hero, Experience and Contact, and reacts to the pointer. */
 body{background:var(--iv)}
 ::selection{background:rgba(214,176,104,.35);color:#fff7e6}
 .lw{background:
@@ -371,7 +339,6 @@ body{background:var(--iv)}
 .dk .sh p{color:#bdb19c}
 .dk :focus-visible{outline-color:var(--sky)}
 
-/* live network canvas */
 .net{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .hbg .net{-webkit-mask:linear-gradient(90deg,rgba(0,0,0,.35),#000 55%);mask:linear-gradient(90deg,rgba(0,0,0,.35),#000 55%)}
 .hbg::before{display:none}
@@ -381,17 +348,14 @@ body{background:var(--iv)}
   linear-gradient(180deg,#0b0a08 0%,#100e0a 100%)}
 .hero h1 em{background:linear-gradient(100deg,#ecd49d 0%,#d6b068 50%,#b88f45 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
 
-/* nav */
 .nav{background:rgba(11,10,8,.8);border-bottom-color:rgba(234,214,166,.1);box-shadow:0 10px 30px -24px rgba(0,0,0,.9)}
 .mk{background:linear-gradient(155deg,#f0dcae,#d6b068 50%,#a9823e);color:#0b0a08;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -8px rgba(214,176,104,.6)}
 
-/* buttons: three-step gold gradient with a top highlight */
 .btn.p,.lk a:first-child{background:linear-gradient(180deg,#ecd49d 0%,#d6b068 52%,#b88f45 100%);border-color:#c9a25a;color:#0b0a08;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 18px -12px rgba(214,176,104,.55)}
 @media(hover:hover){.btn.p:hover,.lk a:first-child:hover{background:linear-gradient(180deg,#f5e2b6 0%,#e2bf78 52%,#c69c50 100%);border-color:#e2bf78;color:#0b0a08;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 32px -14px rgba(214,176,104,.6)}}
 .btn{border-color:rgba(234,214,166,.35)}
 .btn:not(.p):not(.l){background:rgba(21,19,15,.7);color:var(--navy)}
 
-/* surfaces: card gradient + hairline border + soft layered shadow */
 .card,.sys,.proof{background:linear-gradient(180deg,#17140f 0%,#121009 55%,#0f0d0a 100%);border-color:#2b261d;box-shadow:inset 0 1px 0 rgba(234,214,166,.07),0 1px 2px rgba(0,0,0,.4),0 18px 40px -26px rgba(0,0,0,.85)}
 @media(hover:hover){.card:hover{border-color:rgba(214,176,104,.45);box-shadow:inset 0 1px 0 rgba(234,214,166,.1),0 2px 4px rgba(0,0,0,.4),0 36px 64px -34px rgba(214,176,104,.28)}}
 .sys{box-shadow:inset 0 1px 0 rgba(234,214,166,.08),0 2px 6px rgba(0,0,0,.4),0 40px 80px -40px rgba(214,176,104,.3)}
@@ -410,13 +374,11 @@ body{background:var(--iv)}
   .btn:not(.p):not(.l):hover,.lk a:not(:first-child):hover{background:rgba(214,176,104,.1);border-color:var(--blue);color:var(--sky);box-shadow:0 12px 26px -16px rgba(214,176,104,.45)}
 }
 
-/* stats band */
 .stats.dk{border:0}
 .stats.dk .w>div{border-color:rgba(234,214,166,.12)}
 .stats.dk span{color:#bdb19c}
 .stats.dk b{background:linear-gradient(180deg,#fff7e6 30%,#d6b068);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* experience band: glass panels */
 #experience.dk .tl,#experience.dk .sk{background:linear-gradient(180deg,rgba(234,214,166,.07),rgba(234,214,166,.02));border:1px solid rgba(234,214,166,.12);border-radius:22px;padding:28px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:inset 0 1px 0 rgba(234,214,166,.1),0 30px 60px -40px rgba(0,0,0,.8)}
 #experience.dk .tl{border-left:1px solid rgba(234,214,166,.12)}
 #experience.dk .tl>li{border-left:1px solid rgba(214,176,104,.3);margin-left:6px}
@@ -431,7 +393,6 @@ body{background:var(--iv)}
 @media(hover:hover){#experience.dk .sk>div:hover b{color:var(--sky)}#experience.dk .tl li:hover::before{background:var(--sky)}}
 @media(max-width:520px){#experience.dk .tl,#experience.dk .sk{padding:22px 18px}}
 
-/* contact + footer */
 .contact.dk{color:#e3d9c6}
 .contact h2{color:#fbf5e8}
 .contact::before{background:radial-gradient(closest-side,rgba(214,176,104,.12),transparent 70%) no-repeat;background-size:50% 50%}
@@ -452,7 +413,6 @@ footer .fl a{color:#e3d9c6}
 .snd,.skip{background:rgba(21,19,15,.9);border-color:#2b261d;color:var(--navy)}
 @media(hover:hover){.snd:hover{box-shadow:0 14px 30px -14px rgba(214,176,104,.45)}}
 
-/* ===== Inside the main five: tabs, charts, diagrams ===== */
 .itabs{display:flex;gap:8px;overflow-x:auto;padding:4px;margin:0 0 18px;background:var(--iv2);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;scrollbar-width:none}
 .itabs::-webkit-scrollbar{display:none}
 .itabs button{flex:none;font:500 15px/1 Jost,system-ui,sans-serif;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:11px 18px;cursor:pointer;transition:background-color var(--t2) var(--e),color var(--t2) var(--e),box-shadow var(--t2) var(--e)}
@@ -507,7 +467,6 @@ footer .fl a{color:#e3d9c6}
 @media(max-width:560px){.ifig{padding:18px;border-radius:18px}.ihead h3{font-size:27px}.ich .dn{justify-content:center}.ich .dn svg{width:170px}}
 @media(prefers-reduced-motion:reduce){.ipan{animation:none}}
 
-/* Motionova preview gallery */
 .mnv{width:min(1120px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid rgba(214,176,104,.3);border-radius:20px;background:#0d0b08;color:#eee6d6;box-shadow:0 40px 120px -30px rgba(0,0,0,.8);overflow:hidden}
 .mnv::backdrop{background:rgba(6,5,4,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .mnv[open]{display:flex;flex-direction:column;animation:mnvin .3s cubic-bezier(.22,1,.36,1)}
@@ -532,6 +491,26 @@ footer .fl a{color:#e3d9c6}
 @media(max-width:600px){.mnv .ms{padding:12px 8px 6px}.mnv .nv{display:none}.mnv .ms img{max-height:calc(100dvh - 400px)}.mnv .mh small{display:none}.mnv .mc{font-size:13.5px}.mnv .mf{font-size:12px;padding:8px 14px 12px}.mnv .mt button{width:72px;height:46px}}
 .ihead .ipv{margin-left:auto;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(234,214,166,.3);color:var(--sky);text-decoration:none;font-size:14.5px;font-weight:500}
 @media(hover:hover){.ihead .ipv:hover{background:rgba(214,176,104,.1);border-color:var(--blue)}}
+.sh h2 em{font-style:italic;font-weight:500;color:var(--blue)}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{position:relative;padding:26px 24px 24px;border-radius:20px;border:1px solid #2b261d;background:linear-gradient(180deg,#16140f,#0f0d0a);box-shadow:inset 0 1px 0 rgba(234,214,166,.06),0 18px 40px -28px rgba(0,0,0,.85);transition:opacity .7s var(--e) var(--d,0s),translate .7s var(--e) var(--d,0s),border-color var(--t2) var(--e),transform var(--t3) var(--e)}
+.svc .n{display:block;font:500 italic 22px/1 Cormorant,Georgia,serif;color:var(--blue);margin-bottom:18px}
+.svc h3{font-size:26px;margin-bottom:8px}
+.svc p{font-size:15.5px;color:var(--muted);margin:0}
+@media(hover:hover){.svc:hover{border-color:rgba(214,176,104,.45);transform:translateY(-3px)}}
+.stack{margin-top:56px}
+.stkh{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid rgba(234,214,166,.14);margin-bottom:8px}
+.stkh b{font:600 28px/1.1 Cormorant,Georgia,serif;color:var(--navy)}
+.stkh span{font-size:14px;color:var(--muted);letter-spacing:.02em}
+.stkg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.stk{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:start;padding:18px 0;border-bottom:1px solid rgba(234,214,166,.08)}
+.stk h3{font:600 12.5px/1.6 Jost,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);padding-top:5px}
+.stk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.stk li{font-size:14px;padding:5px 12px;border-radius:999px;background:rgba(214,176,104,.06);border:1px solid rgba(214,176,104,.2);color:var(--navy2);transition:border-color var(--t2) var(--e),background-color var(--t2) var(--e)}
+@media(hover:hover){.stk li:hover{border-color:var(--blue);background:rgba(214,176,104,.12)}}
+@media(max-width:960px){.svcs{grid-template-columns:1fr 1fr}.stkg{grid-template-columns:1fr}}
+@media(max-width:600px){.svcs{grid-template-columns:1fr}.stk{grid-template-columns:1fr;gap:10px}}
+.xp{grid-template-columns:1fr;max-width:900px}
 </style>
 <noscript><style>[data-r],[data-h]{opacity:1!important;translate:none!important;transform:none!important}.dots i{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -548,11 +527,11 @@ footer .fl a{color:#e3d9c6}
 
 <nav class="nav" aria-label="Sections"><div class="w">
   <a class="brand" href="#top"><span class="mk">D³</span><b>D³ Technologies</b></a>
-  <div class="links"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#experience">Experience</a><a href="#how">How I work</a><span class="ind" aria-hidden="true"></span></div>
-  <a class="btn p hire" href="#contact">Hire me<svg class="ar r" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  <div class="links"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><span class="ind" aria-hidden="true"></span></div>
+  <a class="btn p hire" href="#contact">Hire me</a>
   <button class="mb" type="button" aria-expanded="false" aria-controls="mm" aria-label="Open menu"><i></i><i></i></button>
 </div>
-<div class="mm" id="mm"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#experience">Experience</a><a href="#how">How I work</a><a href="#contact">Contact</a></div></nav>
+<div class="mm" id="mm"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero" id="top"><div class="hbg" aria-hidden="true"><canvas class="net"></canvas><i class="glow"></i></div><div class="w">
   <div>
@@ -560,7 +539,7 @@ footer .fl a{color:#e3d9c6}
     <h1 data-h style="--d:.13s">David Ibukun Samuel, <em>full&#8209;stack developer.</em></h1>
     <p class="lead" data-h style="--d:.21s">I build web products people can rely on, from the interface to the database behind it.</p>
     <p class="sub" data-h style="--d:.28s">D³ Technologies is my studio. I've taken eleven products from idea to working software, seven of them live, with payments, authentication, AI features and automated content behind them. I started on a customer support and QA desk, so I build for real users and the moments things go wrong.</p>
-    <div class="btns" data-h style="--d:.35s"><a class="btn p" href="#work">See my work<svg class="ar d" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a><a class="btn" href="mailto:Ibukundavid552@gmail.com"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Ibukundavid552@gmail.com</a><a class="btn" href="tel:+2349127106664"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+234 912 710 6664</a><a class="btn" href="tel:+2348134165518"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+234 813 416 5518</a></div>
+    <div class="btns" data-h style="--d:.35s"><a class="btn p" href="#work">See my work</a><a class="btn" href="mailto:Ibukundavid552@gmail.com"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Ibukundavid552@gmail.com</a><a class="btn" href="tel:+2349127106664"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+234 912 710 6664</a><a class="btn" href="tel:+2348134165518"><svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+234 813 416 5518</a></div>
   </div>
   <aside class="sys" data-h style="--d:.3s" aria-label="Products I've built">
     <header><b>Systems online</b><span>11 products</span></header>
@@ -633,8 +612,14 @@ footer .fl a{color:#e3d9c6}
   </div>
 </div></section>
 
+<section class="band lw" id="skills"><div class="w">
+  <div class="sh" data-r><h2>Skills &amp; <em>technologies</em></h2><p>What I bring to a team, and the tools behind eleven products.</p></div>
+  <div class="svcs"><div class="svc" data-r><span class="n">01</span><h3>Full-stack web development</h3><p>Web apps from the database to the interface: accounts, payments, dashboards and admin tools.</p></div><div class="svc" data-r><span class="n">02</span><h3>Product design &amp; management</h3><p>From the user's problem to a written plan, a Figma design and a launch that can be measured.</p></div><div class="svc" data-r><span class="n">03</span><h3>Quality assurance &amp; testing</h3><p>Manual and automated tests on sign-up, checkout and permission flows, with bug reports developers can act on.</p></div><div class="svc" data-r><span class="n">04</span><h3>AI-powered features</h3><p>Gemini text and image features and in-browser face tracking, built into products people use.</p></div><div class="svc" data-r><span class="n">05</span><h3>Automation &amp; content pipelines</h3><p>Scheduled jobs that gather, check and publish content around the clock, with no one at the keyboard.</p></div><div class="svc" data-r><span class="n">06</span><h3>Animation &amp; motion</h3><p>A drawing and animation engine for my studio, plus motion design across every interface I ship.</p></div></div>
+  <div class="stack"><div class="stkh" data-r><b>Technology stack</b><span>47 tools I've shipped with</span></div><div class="stkg"><div class="stk" data-r><h3>Languages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HTML5</li><li>CSS3</li></ul></div><div class="stk" data-r><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>Vite</li><li>React Router</li><li>Tailwind CSS</li><li>Framer Motion</li><li>Three.js</li><li>HTML Canvas</li><li>Progressive Web Apps</li></ul></div><div class="stk" data-r><h3>Backend &amp; data</h3><ul><li>Node.js</li><li>Supabase</li><li>PostgreSQL</li><li>Row Level Security</li><li>Edge Functions</li><li>REST APIs</li><li>Zod</li><li>Auth &amp; storage</li></ul></div><div class="stk" data-r><h3>Cloud &amp; DevOps</h3><ul><li>Vercel</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>Git &amp; GitHub</li><li>pnpm</li><li>Turborepo</li></ul></div><div class="stk" data-r><h3>AI &amp; vision</h3><ul><li>Google Gemini API</li><li>Google MediaPipe</li><li>AI-assisted development</li></ul></div><div class="stk" data-r><h3>Payments &amp; data feeds</h3><ul><li>Paystack</li><li>RSS &amp; Atom feeds</li><li>GDELT</li><li>Web Audio API</li></ul></div><div class="stk" data-r><h3>Testing &amp; quality</h3><ul><li>Playwright</li><li>Vitest</li><li>Testing Library</li><li>ESLint</li><li>Prettier</li><li>User acceptance testing</li></ul></div><div class="stk" data-r><h3>Design &amp; web</h3><ul><li>Figma</li><li>WordPress</li><li>Web hosting</li><li>Image editing</li><li>Responsive design</li><li>Accessibility</li></ul></div></div></div>
+</div></section>
+
 <section class="band dk" id="experience"><canvas class="net" data-tone="dark" aria-hidden="true"></canvas><div class="w">
-  <div class="sh" data-r><h2>Experience &amp; skills</h2><p>Where I've worked and studied, and the tools I use to ship.</p></div>
+  <div class="sh" data-r><h2>Experience</h2><p>Where I've worked, studied and built.</p></div>
   <div class="xp">
     <ol class="tl" data-r>
       <li><span class="when">Now</span><h3>D³ Technologies</h3><p>Building and shipping web products, and open to remote developer, product and QA roles. Awaiting NYSC mobilisation.</p></li>
@@ -643,15 +628,6 @@ footer .fl a{color:#e3d9c6}
       <li><span class="when">Apr – Oct 2025</span><h3>Customer Support &amp; QA Intern (SIWES)</h3><p>Stipend Integrated Solutions, Ikenne</p><ul><li>Supported users of the Stipend mobile app during development, resolving account issues</li><li>Turned user complaints into clear, reproducible issue reports for the developers</li><li>Manually tested new features and releases: user flows, screens and edge cases</li><li>Built WordPress websites, managed their hosting and optimised images for the web</li></ul></li>
       <li><span class="when">2022 – 2026</span><h3>B.Sc. (Hons) Software Engineering</h3><p>Precious Cornerstone University, Ibadan · Second Class Honours (Upper Division), CGPA 4.38 / 5.00</p></li>
     </ol>
-    <div class="sk" data-r>
-      <div><b>Frontend</b>React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS, Framer Motion, HTML, CSS</div>
-      <div><b>Backend &amp; data</b>Supabase, PostgreSQL, Row Level Security, Edge Functions, REST APIs, Authentication, Storage</div>
-      <div><b>AI &amp; vision</b>Google Gemini API (text and image), Google MediaPipe Face Landmarker</div>
-      <div><b>Payments &amp; apps</b>Paystack, Vercel serverless functions, Progressive Web Apps, offline support</div>
-      <div><b>Automation</b>Node.js, GitHub Actions CI, RSS and Atom feeds, GDELT</div>
-      <div><b>Testing &amp; QA</b>Manual testing, Playwright, Vitest, bug reporting, user acceptance checks</div>
-      <div><b>Web &amp; tools</b>WordPress, web hosting, image editing, Git, Figma, VS Code, Vercel</div>
-    </div>
   </div>
 </div></section>
 
@@ -680,22 +656,19 @@ footer .fl a{color:#e3d9c6}
 <footer><div class="w"><span>© 2026 D³ Technologies · David Ibukun Samuel · <em>D³ — Dave De Developer</em></span><span class="fl"><a href="mailto:Ibukundavid552@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>Email</a><a href="tel:+2349127106664"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Phone</a><a href="#top"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg>Back to top</a></span></div></footer>
 
 <script>{
-/* reveal on scroll */
+
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-/* count-up for the stats row, ends on the exact number written in the page */
+
 const countUp=el=>{const b=el.querySelector('b');if(!b)return;const txt=b.textContent,end=parseFloat(txt),dec=(txt.split('.')[1]||'').length,t0=performance.now(),D=1100;
   const f=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);b.textContent=k<1?(end*e).toFixed(dec):txt;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
-/* reveal on scroll: items that arrive together are staggered by 80 ms */
+
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>{let k=0;es.forEach(x=>{if(x.isIntersecting){const t=x.target;t.style.setProperty('--d',Math.min(k++,5)*80+'ms');t.classList.add('in');if(t.hasAttribute('data-count')&&!RM)countUp(t);io.unobserve(t)}})},{rootMargin:'0px 0px -8% 0px'}):null;
-/* the page starts revealing once the intro has gone */
+
 const ready=()=>{if(document.body.classList.contains('ready'))return;document.body.classList.add('ready');document.querySelectorAll('[data-r]').forEach(el=>io?io.observe(el):el.classList.add('in'))};
 
-
-/* status ticker */
 const tk=document.getElementById('tk'),lines=['news robot · 40+ sources checked · 0 duplicates','checkout · stock locked · 0 oversold','deposit · confirmed with Paystack on the server','face scan · 478 landmarks · on device','tests · 28 of 28 passing','travel · security map updated','studio hub · 13 live checks after every deploy'];let ti=0;
 setInterval(()=>{ti=(ti+1)%lines.length;tk.textContent=lines[ti]},2600);
 
-/* intro: data settles into the D³ mark (about 5 s, skippable, first visit only) */
 const intro=document.getElementById('intro'),cv=document.getElementById('fx'),cx=cv.getContext('2d'),bar=intro.querySelector('.bar i'),cap=intro.querySelector('.cap');
 let seen=false;try{seen=sessionStorage.getItem('d3-intro')==='1'}catch(e){}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -716,14 +689,14 @@ if(seen||reduce){intro.remove();done=true;ready()}else{
   const T=5200,t0=performance.now();
   const ease=t=>1-Math.pow(1-t,3);
   const frame=now=>{const t=(now-t0)/T;cx.clearRect(0,0,W,H);
-    /* falling data streams */
+    
     cx.font='12px ui-monospace, Menlo, monospace';
     for(const s of streams){const y=((now/1000*s.sp+s.o)%1)*H*1.3-H*.15,fade=Math.max(0,1-t*1.1);cx.fillStyle='rgba(214,176,104,'+(.14*fade)+')';for(let k=0;k<6;k++)cx.fillText(glyphs[(k+Math.floor(now/180))%glyphs.length],s.x*W,y-k*16)}
-    /* particles converge */
+    
     for(const p of pts){const k=Math.min(1,Math.max(0,(t*1.35-p.dl*.45)/.75)),e=ease(k),x=p.x+(p.tx-p.x)*e,y=p.y+(p.ty-p.y)*e;
       cx.fillStyle=k<1?'rgba(214,176,104,'+(.35+.5*e)+')':'#ead6a6';
       if(k<.85){cx.font=Math.round(p.s*1.6)+'px ui-monospace, Menlo, monospace';cx.fillText(p.g,x,y)}else cx.fillRect(x-p.s/2,y-p.s/2,p.s,p.s)}
-    /* white light sweep across the mark */
+    
     if(t>.62){const sx=(t-.62)/.3*W*1.4-W*.2,gr=cx.createLinearGradient(sx-120,0,sx+120,0);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(.5,'rgba(255,255,255,.75)');gr.addColorStop(1,'rgba(255,255,255,0)');cx.fillStyle=gr;cx.globalCompositeOperation='source-atop';cx.fillRect(0,0,W,H);cx.globalCompositeOperation='source-over'}
     if(t>.6)cap.classList.add('on');
     bar.style.width=Math.min(100,t*100)+'%';
@@ -731,11 +704,10 @@ if(seen||reduce){intro.remove();done=true;ready()}else{
   raf=requestAnimationFrame(frame);
 }
 
-/* ambient sound: waterfall + birdsong, made in the browser; off until tapped */
 const btn=document.querySelector('.snd'),lb=btn.querySelector('.lb');let ac=null,master=null,on=false,birdT=0;
 const startAudio=()=>{
   ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
-  /* water: brown-ish noise through filters, with a slow swell */
+  
   const len=ac.sampleRate*4,buf=ac.createBuffer(2,len,ac.sampleRate);
   for(let c=0;c<2;c++){const d=buf.getChannelData(c);let last=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;last=(last+.045*w)/1.045;d[i]=last*3.2+w*.08}}
   const src=ac.createBufferSource();src.buffer=buf;src.loop=true;
@@ -760,8 +732,6 @@ btn.addEventListener('click',async()=>{
   btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',on);lb.textContent=on?'Sound on':'Sound off';btn.setAttribute('aria-label',on?'Turn ambient sound off':'Turn ambient sound on')});
 document.addEventListener('visibilitychange',()=>{if(ac&&on){document.hidden?ac.suspend():ac.resume()}});
 
-/* live network: drifting nodes joined by lines; nodes ease away from the pointer and link to it.
-   Runs only while its section is on screen; fewer nodes on small screens; still frame with reduced motion. */
 document.querySelectorAll('canvas.net').forEach(cv=>{
   const host=cv.closest('section,header'),dark=cv.dataset.tone==='dark',cx=cv.getContext('2d'),C=dark?'234,214,166':'214,176,104';
   const LA=dark?.2:.13,DA=dark?.55:.38,L=132;
@@ -787,11 +757,9 @@ document.querySelectorAll('canvas.net').forEach(cv=>{
   document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(vis&&!RM&&!raf)raf=requestAnimationFrame(loop)});
 });
 
-/* ---- interactions ---- */
 const fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
-document.addEventListener('touchstart',()=>{},{passive:true}); /* lets :active press states show on iOS */
+document.addEventListener('touchstart',()=>{},{passive:true}); 
 
-/* nav: sliding indicator follows hover, rests on the section you're reading */
 const nav=document.querySelector('.nav'),nl=nav.querySelector('.links'),ind=nl.querySelector('.ind'),mb=nav.querySelector('.mb'),mm=document.getElementById('mm');
 let hov=false;
 const place=a=>{if(!a){ind.style.opacity='0';return}
@@ -808,7 +776,6 @@ if('IntersectionObserver' in window){const so=new IntersectionObserver(es=>es.fo
   ['top','work','experience','how','contact'].forEach(id=>{const el=document.getElementById(id);if(el)so.observe(el)})}
 addEventListener('resize',()=>place(nl.querySelector('a.on')));
 
-/* mobile menu */
 const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')};
 mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
 mm.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
@@ -817,19 +784,15 @@ document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.co
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
 addEventListener('resize',()=>{if(innerWidth>700)setMenu(false)});
 
-/* hero: soft light that drifts toward the pointer, then settles back */
 const hero=document.querySelector('.hero'),glow=hero.querySelector('.glow');
 const home=()=>{const r=hero.getBoundingClientRect(),sy=document.querySelector('.sys').getBoundingClientRect();glow.style.transform='translate('+(sy.left-r.left+sy.width/2)+'px,'+(sy.top-r.top+sy.height/2)+'px)'};
 home();addEventListener('resize',home);
 if(fine&&!RM){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();glow.style.transform='translate('+(e.clientX-r.left)+'px,'+(e.clientY-r.top)+'px)'});hero.addEventListener('pointerleave',home)}
 
-/* pointer spotlight on cards and panels */
 if(fine&&!RM)document.querySelectorAll('.card,.sys,.proof').forEach(el=>{el.classList.add('spot');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')})});
 
-/* overselling test: dots fill in one by one when the panel arrives */
 document.querySelectorAll('.dots i').forEach((d,i)=>d.style.setProperty('--i',i));
 
-/* contact form: checks each field, then opens the visitor's email app with the message written */
 const cf=document.querySelector('.cf');
 if(cf){const fields=[...cf.querySelectorAll('input,textarea')],sb=cf.querySelector('button'),bt=sb.querySelector('.bt'),fs=cf.querySelector('.fs');
   const why=el=>{const v=el.value.trim();
@@ -884,7 +847,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',()=>rende
 }</script>
 <dialog class="mnv" id="mnvdlg" aria-label="Motionova Studios app preview"><div class="mh"><div><b>Motionova Studios · Studio Hub</b><small>Preview of the live app</small></div><button type="button" class="mx">Close</button></div><div class="ms"><button type="button" class="nv p" aria-label="Previous screenshot">‹</button><img src="img/motionova-dashboard-dark.jpg" width="1440" height="1266" alt="Studio overview in dark mode: live counts, quick actions, recently updated projects and team activity"><button type="button" class="nv n" aria-label="Next screenshot">›</button></div><p class="mc" aria-live="polite">Studio overview in dark mode: live counts, quick actions, recently updated projects and team activity</p><div class="mt"><button type="button" data-i="0" aria-label="Screenshot 1: Studio overview in dark mode: live counts, quick actions, recently updated projects and team activity" aria-current="true"><img src="img/motionova-dashboard-dark.jpg" alt="" loading="lazy" width="1440" height="1266"></button><button type="button" data-i="1" aria-label="Screenshot 2: Projects: every production with its status, cover, scenes and members, with search and filters"><img src="img/motionova-projects-dark.jpg" alt="" loading="lazy" width="1440" height="1109"></button><button type="button" data-i="2" aria-label="Screenshot 3: The same overview in light mode"><img src="img/motionova-dashboard-light.jpg" alt="" loading="lazy" width="1440" height="1281"></button><button type="button" data-i="3" aria-label="Screenshot 4: On a phone: the overview with the bottom tab bar"><img src="img/motionova-phone.jpg" alt="" loading="lazy" width="585" height="1266"></button><button type="button" data-i="4" aria-label="Screenshot 5: Sign-in: the studio is private and invitation only"><img src="img/motionova-login.jpg" alt="" loading="lazy" width="1440" height="900"></button></div><p class="mf">Real screenshots of the app, shown with a sample studio and test data. Sign-in is by invitation only because it is the studio's private workspace.</p></dialog>
 <script>{
-/* Motionova preview gallery */
+
 const g=document.getElementById('mnvdlg');if(g){
 const shots=[...g.querySelectorAll('.mt button')],img=g.querySelector('.ms img'),cap=g.querySelector('.mc');let k=0;
 const go=i=>{k=(i+shots.length)%shots.length;const t=shots[k].querySelector('img');img.src=t.src;img.width=t.width;img.height=t.height;
