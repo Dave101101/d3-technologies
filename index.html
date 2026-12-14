@@ -491,7 +491,6 @@ footer .fl a{color:#e3d9c6}
 @media(max-width:600px){.mnv .ms{padding:12px 8px 6px}.mnv .nv{display:none}.mnv .ms img{max-height:calc(100dvh - 400px)}.mnv .mh small{display:none}.mnv .mc{font-size:13.5px}.mnv .mf{font-size:12px;padding:8px 14px 12px}.mnv .mt button{width:72px;height:46px}}
 .ihead .ipv{margin-left:auto;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(234,214,166,.3);color:var(--sky);text-decoration:none;font-size:14.5px;font-weight:500}
 @media(hover:hover){.ihead .ipv:hover{background:rgba(214,176,104,.1);border-color:var(--blue)}}
-.sh h2 em{font-style:italic;font-weight:500;color:var(--blue)}
 .svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .svc{position:relative;padding:26px 24px 24px;border-radius:20px;border:1px solid #2b261d;background:linear-gradient(180deg,#16140f,#0f0d0a);box-shadow:inset 0 1px 0 rgba(234,214,166,.06),0 18px 40px -28px rgba(0,0,0,.85);transition:opacity .7s var(--e) var(--d,0s),translate .7s var(--e) var(--d,0s),border-color var(--t2) var(--e),transform var(--t3) var(--e)}
 .svc .n{display:block;font:500 italic 22px/1 Cormorant,Georgia,serif;color:var(--blue);margin-bottom:18px}
@@ -511,6 +510,57 @@ footer .fl a{color:#e3d9c6}
 @media(max-width:960px){.svcs{grid-template-columns:1fr 1fr}.stkg{grid-template-columns:1fr}}
 @media(max-width:600px){.svcs{grid-template-columns:1fr}.stk{grid-template-columns:1fr;gap:10px}}
 .xp{grid-template-columns:1fr;max-width:900px}
+.eyebrow{display:block;font:600 12.5px/1.5 Jost,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin-bottom:14px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.feat h2{font-size:clamp(42px,5.5vw,64px)}
+.feat h2 em,.sh h2 em{font-style:italic;font-weight:500;color:var(--blue)}
+.flead{font-size:17.5px;line-height:1.6;color:var(--text);margin:16px 0 0}
+.dk .flead{color:#e3d9c6}
+.idea,.how2{margin-top:22px;padding:4px 0 4px 18px;border-left:2px solid var(--blue)}
+.idea small,.how2 small,.fnext small,.fsteps small{display:block;font:600 11.5px/1.5 Jost,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.idea p,.how2 p{margin:0;font-size:15.5px;line-height:1.65;color:var(--muted)}
+.dk .idea p{color:#c9bea9}
+.bens{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 26px}
+.bens b{display:block;font:600 21px/1.2 Cormorant,Georgia,serif;margin-bottom:5px}
+.bens span{font-size:14.5px;line-height:1.55;color:#bdb19c}
+.gal{min-width:0}
+.gmain{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:#090806;border:1px solid rgba(234,214,166,.16);box-shadow:0 40px 80px -40px rgba(0,0,0,.9),0 0 0 6px rgba(234,214,166,.03)}
+.gmain.r43{aspect-ratio:4/3.3}
+.gmain img{width:100%;height:100%;object-fit:contain;display:block;transition:opacity .25s var(--e)}
+.gmain img.sw{opacity:.2}
+.gcap{font-size:13.5px;color:var(--muted);margin:12px 2px 0;min-height:1.5em}
+.gth{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:12px}
+.gth button{padding:0;border:1px solid rgba(234,214,166,.14);border-radius:10px;overflow:hidden;background:#090806;aspect-ratio:16/10;cursor:pointer;opacity:.6;transition:opacity var(--t2) var(--e),border-color var(--t2) var(--e);touch-action:manipulation}
+.gth button img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.gth button[aria-current="true"]{opacity:1;border-color:var(--blue)}
+@media(hover:hover){.gth button:hover{opacity:1}}
+.fsteps{margin-top:64px}
+.fsh,.fsteps .fsh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid rgba(234,214,166,.14)}
+.fsh b{font:600 28px/1.1 Cormorant,Georgia,serif}
+.fsh span{font-size:14px;color:#bdb19c}
+.fsteps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.fsteps li{padding:22px 22px 4px 0;border-right:1px solid rgba(234,214,166,.1);margin-right:22px}
+.fsteps li:last-child{border-right:0;margin-right:0}
+.fsteps li small{font:500 italic 22px/1 Cormorant,Georgia,serif;letter-spacing:0;text-transform:none;color:var(--blue);margin-bottom:10px}
+.fsteps li b{display:block;font:600 20px/1.2 Cormorant,Georgia,serif;margin-bottom:6px}
+.fsteps li span{font-size:14.5px;line-height:1.55;color:#bdb19c}
+.fnext{margin-top:40px;display:grid;grid-template-columns:1fr 1fr auto;gap:18px;align-items:stretch}
+.fnext>div{padding:22px;border-radius:18px;background:linear-gradient(180deg,rgba(234,214,166,.07),rgba(234,214,166,.02));border:1px solid rgba(234,214,166,.12)}
+.fnext b{display:block;font:600 21px/1.2 Cormorant,Georgia,serif;margin-bottom:6px}
+.fnext span{font-size:14.5px;line-height:1.55;color:#bdb19c}
+.fnext .btn{align-self:center}
+.game{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:52px;align-items:start;padding:44px 0;border-top:1px solid rgba(234,214,166,.1)}
+.game:first-of-type{border-top:0;padding-top:8px}
+.game.rev .gal{order:2}
+.game h3{font-size:clamp(36px,4.2vw,48px)}
+.gfeat{margin:20px 0 0;padding-left:18px;font-size:15.5px;line-height:1.55;color:var(--text)}
+.gfeat li{margin:7px 0}.gfeat li::marker{color:var(--blue)}
+.gfeat b{color:var(--navy);font-weight:600}
+.gtxt .tg{margin-top:22px}
+.gtxt .btn,.ftxt .btn{margin-top:24px}
+@media(min-width:961px){.game .gal,.feat .gal{position:sticky;top:96px}}
+@media(max-width:960px){.feat,.game{grid-template-columns:1fr;gap:32px}.game.rev .gal{order:0}.fsteps ol{grid-template-columns:1fr 1fr}.fsteps li:nth-child(2){border-right:0;margin-right:0}.fnext{grid-template-columns:1fr}.fnext .btn{justify-self:start}}
+@media(max-width:600px){.bens{grid-template-columns:1fr}.fsteps ol{grid-template-columns:1fr}.fsteps li{border-right:0;margin-right:0;border-bottom:1px solid rgba(234,214,166,.08);padding-bottom:18px}.gth{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <noscript><style>[data-r],[data-h]{opacity:1!important;translate:none!important;transform:none!important}.dots i{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -527,11 +577,11 @@ footer .fl a{color:#e3d9c6}
 
 <nav class="nav" aria-label="Sections"><div class="w">
   <a class="brand" href="#top"><span class="mk">D³</span><b>D³ Technologies</b></a>
-  <div class="links"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><span class="ind" aria-hidden="true"></span></div>
+  <div class="links"><a href="#work">Work</a><a href="#studio">Motionova</a><a href="#games">Games</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><span class="ind" aria-hidden="true"></span></div>
   <a class="btn p hire" href="#contact">Hire me</a>
   <button class="mb" type="button" aria-expanded="false" aria-controls="mm" aria-label="Open menu"><i></i><i></i></button>
 </div>
-<div class="mm" id="mm"><a href="#work">Work</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><a href="#contact">Contact</a></div></nav>
+<div class="mm" id="mm"><a href="#work">Work</a><a href="#studio">Motionova</a><a href="#games">Games</a><a href="#inside">Numbers</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#how">How I work</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero" id="top"><div class="hbg" aria-hidden="true"><canvas class="net"></canvas><i class="glow"></i></div><div class="w">
   <div>
@@ -570,7 +620,107 @@ footer .fl a{color:#e3d9c6}
 </div>
 </div></section>
 
-<section class="band" id="inside"><div class="w">
+<section class="band dk" id="studio"><canvas class="net" data-tone="dark" aria-hidden="true"></canvas><div class="w">
+  <div class="feat">
+    <div class="ftxt" data-r>
+      <span class="eyebrow">Founder · Animation &amp; creative technology</span>
+      <h2>Motionova <em>Studios</em></h2>
+      <p class="flead">An independent animation studio, and the software it runs on. I founded Motionova and built its private production system, Studio Hub, from the database to the last button.</p>
+      <div class="idea"><small>The idea</small><p>Small animation teams lose hours to files scattered across drives, chats and spreadsheets. Motionova puts the whole production in one private place: every project, scene, file and person, from the first sketch to the approved shot.</p></div>
+      <ul class="bens">
+        <li><b>One home for every production</b><span>Projects, scenes and a production board that tracks each shot from planned to approved.</span></li>
+        <li><b>Files that never go missing</b><span>Uploads up to 5 GB, version history, and private storage with download links that expire in 5 minutes.</span></li>
+        <li><b>The right access for each person</b><span>Owner, editor and viewer roles on every project, enforced by the database itself.</span></li>
+        <li><b>Works at the desk and on the go</b><span>Full studio on desktop and phone, in light and dark mode.</span></li>
+      </ul>
+    </div>
+    <div class="gal" data-r>
+      <div class="gmain r43"><img src="img/motionova-dashboard-dark.jpg" width="1440" height="1266" alt="Studio overview: live counts, quick actions, recent projects and team activity" loading="lazy"></div>
+      <p class="gcap">Studio overview: live counts, quick actions, recent projects and team activity</p>
+      <div class="gth">
+        <button type="button" aria-current="true" data-cap="Studio overview: live counts, quick actions, recent projects and team activity"><img src="img/motionova-dashboard-dark.jpg" alt="" width="1440" height="1266" loading="lazy"></button>
+        <button type="button" data-cap="Projects: every production with its status, cover, scenes and team"><img src="img/motionova-projects-dark.jpg" alt="" width="1440" height="1109" loading="lazy"></button>
+        <button type="button" data-cap="The same overview in light mode"><img src="img/motionova-dashboard-light.jpg" alt="" width="1440" height="1281" loading="lazy"></button>
+        <button type="button" data-cap="On a phone, with a bottom tab bar for one-handed use"><img src="img/motionova-phone.jpg" alt="" width="585" height="1266" loading="lazy"></button>
+        <button type="button" data-cap="Private sign-in: the real studio is invitation only"><img src="img/motionova-login.jpg" alt="" width="1440" height="900" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+  <div class="fsteps" data-r>
+    <div class="fsh"><b>How it works</b><span>A shot's journey through the studio</span></div>
+    <ol>
+      <li><small>01</small><b>Invite the team</b><span>The studio is private. People join by invitation and get a role.</span></li>
+      <li><small>02</small><b>Plan the production</b><span>Create a project, break it into scenes, and set who can see or edit it.</span></li>
+      <li><small>03</small><b>Upload and version</b><span>Artwork, video, audio and Blender files, compressed in the browser and kept in every version.</span></li>
+      <li><small>04</small><b>Move it to approved</b><span>Each scene moves from planned to in progress, in review and approved, with every change logged.</span></li>
+    </ol>
+  </div>
+  <div class="fnext" data-r>
+    <div><small>Live now</small><b>Motionova Draw &amp; Animate</b><span>A drawing and animation engine built from scratch: layers, brushes, frames, onion skin, playback, and export to GIF, PNG and WebM.</span></div>
+    <div><small>Coming next</small><b>Storyboard, 3D and Desktop</b><span>Storyboard panels and shot lists, Blender integration for 3D, and a desktop companion for local files and render jobs.</span></div>
+    <a class="btn p" href="https://motionova-studio-demo.shallyzuzu.workers.dev" target="_blank" rel="noopener">Explore the live demo</a>
+  </div>
+</div></section>
+
+<section class="band" id="games"><div class="w">
+  <div class="sh" data-r><h2>Games I've <em>built</em></h2><p>Two original game projects, designed, built and tested end to end, playable in any browser.</p></div>
+
+  <article class="game" data-r>
+    <div class="gal">
+      <div class="gmain"><img src="img/wop-battle.jpg" width="1280" height="760" alt="War or Peace in play: infantry, tanks, artillery, catapults and jets on a river map, with the minimap and command bar" loading="lazy"></div>
+      <p class="gcap">In play: units from ancient, modern and air warfare on a river map, with the minimap and command bar.</p>
+    </div>
+    <div class="gtxt">
+      <span class="eyebrow">Real-time strategy · Browser &amp; phone</span>
+      <h3>War or Peace</h3>
+      <p class="flead">A real-time strategy game in the spirit of the classics: gather resources, build a base, train an army and outplay your rivals. It runs straight in the browser, on a laptop or a phone, with nothing to install.</p>
+      <div class="idea"><small>The idea</small><p>Strategy games usually need big downloads, accounts and servers. War or Peace needs only a link: play the computer, or send a room code and battle up to 8 friends online.</p></div>
+      <ul class="gfeat">
+        <li><b>8 maps</b> from desert canyons to island warfare, each in three sizes</li>
+        <li><b>4 kinds of warfare:</b> ancient, modern, air, or every unit at once</li>
+        <li><b>Computer opponents</b> on easy, normal and hard</li>
+        <li><b>Fog of war,</b> high ground, transports, outposts and fuel for aircraft</li>
+        <li><b>Original music</b> composed in code that swells as the battle gets heavier</li>
+      </ul>
+      <div class="how2"><small>How it works</small><p>The host's browser runs the battle and every other player connects to it directly over WebRTC. A tiny server only introduces players to each other and stores nothing. Saves stay on the player's device. 117 automated tests cover the rules, maps, pathfinding, computer players and online sync.</p></div>
+      <div class="tg"><span>React</span><span>TypeScript</span><span>Canvas 2D</span><span>WebRTC</span><span>WebSockets</span><span>Node.js</span></div>
+      <a class="btn p" href="https://war-or-peace.vercel.app" target="_blank" rel="noopener">Play War or Peace</a>
+    </div>
+  </article>
+
+  <article class="game rev" data-r>
+    <div class="gal">
+      <div class="gmain"><img src="img/gamehub-dashboard.jpg" width="1280" height="800" alt="Game Hub home: featured game, player level and daily challenges" loading="lazy"></div>
+      <p class="gcap">Home: featured game, player level and daily challenges</p>
+      <div class="gth">
+        <button type="button" aria-current="true" data-cap="Home: featured game, player level and daily challenges"><img src="img/gamehub-dashboard.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+        <button type="button" data-cap="World Football Manager: a live match with tactics and substitutions"><img src="img/gamehub-football.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+        <button type="button" data-cap="Shadow Detective: five cases, from easy to expert"><img src="img/gamehub-detective.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+        <button type="button" data-cap="Traffic Master: switch the lights and keep the junction moving"><img src="img/gamehub-traffic.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+        <button type="button" data-cap="Word Wars: make words from a timed rack of letters"><img src="img/gamehub-wordwars.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+        <button type="button" data-cap="BrainRush: 60 seconds of quick mental challenges"><img src="img/gamehub-brainrush.jpg" alt="" width="1280" height="800" loading="lazy"></button>
+      </div>
+    </div>
+    <div class="gtxt">
+      <span class="eyebrow">Chrome extension &amp; web app</span>
+      <h3>Game Hub</h3>
+      <p class="flead">Eight original games in one Chrome extension, a click away in the browser toolbar for a quick break. One profile ties them together with XP, levels, achievements and daily challenges.</p>
+      <div class="idea"><small>The idea</small><p>Short, satisfying games without the usual cost: no account, no ads, no special Chrome permissions, and every game works offline.</p></div>
+      <ul class="gfeat">
+        <li><b>World Football Manager:</b> build a club, pick tactics and play a live match engine across full seasons</li>
+        <li><b>Shadow Detective:</b> search crime scenes, catch lies with evidence and name the culprit</li>
+        <li><b>Who Knows More?</b> 227 quiz questions in 9 categories, including African history</li>
+        <li><b>Word Wars:</b> a 115,000-word offline dictionary and a 2-player mode</li>
+        <li><b>Traffic Master, Tiny Empire, Don't Blink and BrainRush</b> for quick arcade, strategy and brain breaks</li>
+      </ul>
+      <div class="how2"><small>How it works</small><p>Built once in React and TypeScript, it ships as both a Chrome extension and a web app. Progress is saved on the device; online leaderboards are optional and check scores against cheating. 56 unit tests plus end-to-end browser tests.</p></div>
+      <div class="tg"><span>React</span><span>TypeScript</span><span>Canvas 2D</span><span>Chrome Extension (MV3)</span><span>Supabase</span></div>
+      <a class="btn p" href="https://game-hub-ten-sigma-71.vercel.app" target="_blank" rel="noopener">Play Game Hub</a>
+    </div>
+  </article>
+</div></section>
+
+<section class="band lw" id="inside"><div class="w">
   <div class="sh" data-r><h2>Inside the main five</h2><p>Real numbers and diagrams from the five products I lead with: what's in them, how they work and how they're tested.</p></div>
   <div class="itabs" role="tablist" aria-label="Products" data-r><button type="button" role="tab" id="t-devcraft" aria-controls="p-devcraft" aria-selected="true" tabindex="0">DevCraft Intelligence</button><button type="button" role="tab" id="t-evergreen" aria-controls="p-evergreen" aria-selected="false" tabindex="-1">Evergreen Ventures</button><button type="button" role="tab" id="t-motionova" aria-controls="p-motionova" aria-selected="false" tabindex="-1">Motionova Studios</button><button type="button" role="tab" id="t-easytravel" aria-controls="p-easytravel" aria-selected="false" tabindex="-1">Easy Travel</button><button type="button" role="tab" id="t-gamehub" aria-controls="p-gamehub" aria-selected="false" tabindex="-1">Game Hub</button></div>
   <div data-r>
@@ -612,7 +762,7 @@ footer .fl a{color:#e3d9c6}
   </div>
 </div></section>
 
-<section class="band lw" id="skills"><div class="w">
+<section class="band" id="skills"><div class="w">
   <div class="sh" data-r><h2>Skills &amp; <em>technologies</em></h2><p>What I bring to a team, and the tools behind eleven products.</p></div>
   <div class="svcs"><div class="svc" data-r><span class="n">01</span><h3>Full-stack web development</h3><p>Web apps from the database to the interface: accounts, payments, dashboards and admin tools.</p></div><div class="svc" data-r><span class="n">02</span><h3>Product design &amp; management</h3><p>From the user's problem to a written plan, a Figma design and a launch that can be measured.</p></div><div class="svc" data-r><span class="n">03</span><h3>Quality assurance &amp; testing</h3><p>Manual and automated tests on sign-up, checkout and permission flows, with bug reports developers can act on.</p></div><div class="svc" data-r><span class="n">04</span><h3>AI-powered features</h3><p>Gemini text and image features and in-browser face tracking, built into products people use.</p></div><div class="svc" data-r><span class="n">05</span><h3>Automation &amp; content pipelines</h3><p>Scheduled jobs that gather, check and publish content around the clock, with no one at the keyboard.</p></div><div class="svc" data-r><span class="n">06</span><h3>Animation &amp; motion</h3><p>A drawing and animation engine for my studio, plus motion design across every interface I ship.</p></div></div>
   <div class="stack"><div class="stkh" data-r><b>Technology stack</b><span>47 tools I've shipped with</span></div><div class="stkg"><div class="stk" data-r><h3>Languages</h3><ul><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HTML5</li><li>CSS3</li></ul></div><div class="stk" data-r><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>Vite</li><li>React Router</li><li>Tailwind CSS</li><li>Framer Motion</li><li>Three.js</li><li>HTML Canvas</li><li>Progressive Web Apps</li></ul></div><div class="stk" data-r><h3>Backend &amp; data</h3><ul><li>Node.js</li><li>Supabase</li><li>PostgreSQL</li><li>Row Level Security</li><li>Edge Functions</li><li>REST APIs</li><li>Zod</li><li>Auth &amp; storage</li></ul></div><div class="stk" data-r><h3>Cloud &amp; DevOps</h3><ul><li>Vercel</li><li>Cloudflare Workers</li><li>GitHub Actions</li><li>Git &amp; GitHub</li><li>pnpm</li><li>Turborepo</li></ul></div><div class="stk" data-r><h3>AI &amp; vision</h3><ul><li>Google Gemini API</li><li>Google MediaPipe</li><li>AI-assisted development</li></ul></div><div class="stk" data-r><h3>Payments &amp; data feeds</h3><ul><li>Paystack</li><li>RSS &amp; Atom feeds</li><li>GDELT</li><li>Web Audio API</li></ul></div><div class="stk" data-r><h3>Testing &amp; quality</h3><ul><li>Playwright</li><li>Vitest</li><li>Testing Library</li><li>ESLint</li><li>Prettier</li><li>User acceptance testing</li></ul></div><div class="stk" data-r><h3>Design &amp; web</h3><ul><li>Figma</li><li>WordPress</li><li>Web hosting</li><li>Image editing</li><li>Responsive design</li><li>Accessibility</li></ul></div></div></div>
@@ -863,5 +1013,7 @@ img.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Ma
 g.addEventListener('close',()=>{document.documentElement.style.overflow=''});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-mnv]');if(!t||document.body.classList.contains('editing'))return;e.preventDefault();go(0);g.showModal();document.documentElement.style.overflow='hidden'});
 }}</script>
+<script>document.querySelectorAll('.gal').forEach(g=>{const m=g.querySelector('.gmain img'),c=g.querySelector('.gcap'),b=[...g.querySelectorAll('.gth button')];b.forEach(x=>x.addEventListener('click',()=>{const t=x.querySelector('img');b.forEach(y=>y.setAttribute('aria-current',y===x));m.classList.add('sw');setTimeout(()=>{m.src=t.src;m.width=t.width;m.height=t.height;m.alt=x.dataset.cap;c.textContent=x.dataset.cap;m.classList.remove('sw')},140)}))})</script>
+
 </body>
 </html>
